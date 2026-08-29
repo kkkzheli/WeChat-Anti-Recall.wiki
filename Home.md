@@ -46,8 +46,3 @@
 ---
 
 *本 wiki 与仓库一同维护，内容基于源码写成。仓库另有三语 README：[简体中文](https://github.com/kkkzheli/WeChat-Anti-Recall/blob/master/README.md) · [English](https://github.com/kkkzheli/WeChat-Anti-Recall/blob/master/README-en-US.md) · [繁體中文](https://github.com/kkkzheli/WeChat-Anti-Recall/blob/master/README-TW.md)*
-
-<style>
-/* GitHub wiki: mark THIS page's sidebar link red (current page) */
-.wiki-custom-sidebar a.internal[href="/kkkzheli/WeChat-Anti-Recall/wiki"], .wiki-custom-sidebar a.internal[href$="/wiki/Home"] { color: var(--fgColor-danger, #f85149) !important; font-weight: 600; }
-</style>

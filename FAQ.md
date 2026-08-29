@@ -71,8 +71,3 @@ Android 规定「强制停止」的应用禁止一切后台自启，通知使用
 ---
 
 更多：[[故障排查]] · [[隐私与免责声明]] · [[保活机制]]
-
-<style>
-/* GitHub wiki: mark THIS page's sidebar link red (current page) */
-.wiki-custom-sidebar a.internal[href$="FAQ"] { color: var(--fgColor-danger, #f85149) !important; font-weight: 600; }
-</style>
