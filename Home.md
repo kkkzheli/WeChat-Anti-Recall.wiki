@@ -8,9 +8,9 @@
 
 > 本项目**不修改**微信原始 APK，不注入、不 Hook，仅依赖 Android 公开的系统通知监听机制。
 
-| 主界面 | 设置 | 桌面图标 |
+| 主界面 | 设置 | 应用图标 |
 | --- | --- | --- |
-| ![主界面](https://raw.githubusercontent.com/kkkzheli/WeChat-Anti-Recall/master/screenshot-v161-main.png) | ![设置](https://raw.githubusercontent.com/kkkzheli/WeChat-Anti-Recall/master/screenshot-v161-settings.png) | ![图标](https://raw.githubusercontent.com/kkkzheli/WeChat-Anti-Recall/master/screenshot-v161-launcher.png) |
+| ![主界面](images/screenshot-main.png) | ![设置](images/screenshot-settings.png) | ![应用图标](images/app-icon.png) |
 
 ## 核心卖点
 
